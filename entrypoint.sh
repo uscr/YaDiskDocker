@@ -28,7 +28,7 @@ case $1 in
         cp $HOME/.config/yandex-disk/iid /config/iid
     ;;
     "start")
-        $YANDEXCMD --no-daemon $@
+        exec $YANDEXCMD --no-daemon "$@"
     ;;
     "stop")
         $YANDEXCMD $@
